@@ -1,7 +1,7 @@
 {
   "versao": 1,
   "valor_total": 200000,
-  "atualizado_em": "2026-12-02T22:50:45.655Z",
+  "atualizado_em": "2026-12-07T16:41:22.617Z",
   "lancamentos": [
     {
       "id": "entrada-luciana",
@@ -432,6 +432,16 @@
       "tipo": "abatimento",
       "autor": "Rogger",
       "registrado_em": "2026-12-02T22:50:45.655Z"
+    },
+    {
+      "id": "local-fc67c37d-d507-4b8c-ad08-e66c63ae549d",
+      "data": "2026-12-07",
+      "valor": 1329,
+      "descricao": "Soin secar ....",
+      "natureza": "abatimento",
+      "tipo": "abatimento",
+      "autor": "Rogger",
+      "registrado_em": "2026-12-07T16:41:22.617Z"
     }
   ]
 }
