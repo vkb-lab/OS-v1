@@ -1,7 +1,7 @@
 {
   "versao": 1,
   "valor_total": 200000,
-  "atualizado_em": "2026-12-07T16:54:09.879Z",
+  "atualizado_em": "2026-12-08T20:59:25.415Z",
   "lancamentos": [
     {
       "id": "entrada-luciana",
@@ -452,6 +452,16 @@
       "tipo": "abatimento",
       "autor": "Rogger",
       "registrado_em": "2026-12-07T16:54:09.879Z"
+    },
+    {
+      "id": "local-a027438b-7788-4854-8179-31cf1ab3bf67",
+      "data": "2026-12-08",
+      "valor": 200,
+      "descricao": "Diferença contabilidade/caldo de cana .",
+      "natureza": "abatimento",
+      "tipo": "abatimento",
+      "autor": "Rogger",
+      "registrado_em": "2026-12-08T20:59:25.415Z"
     }
   ]
 }
