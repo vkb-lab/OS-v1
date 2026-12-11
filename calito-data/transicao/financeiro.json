@@ -1,7 +1,7 @@
 {
   "versao": 1,
   "valor_total": 200000,
-  "atualizado_em": "2026-12-08T20:59:25.415Z",
+  "atualizado_em": "2026-12-11T15:04:29.891Z",
   "lancamentos": [
     {
       "id": "entrada-luciana",
@@ -462,6 +462,16 @@
       "tipo": "abatimento",
       "autor": "Rogger",
       "registrado_em": "2026-12-08T20:59:25.415Z"
+    },
+    {
+      "id": "local-ef93fd0f-7d39-42fb-877b-4d52660db5d2",
+      "data": "2026-12-10",
+      "valor": 500,
+      "descricao": "Pix",
+      "natureza": "abatimento",
+      "tipo": "abatimento",
+      "autor": "Rogger",
+      "registrado_em": "2026-12-11T15:04:29.891Z"
     }
   ]
 }
