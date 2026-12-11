@@ -1,7 +1,7 @@
 {
   "versao": 1,
   "valor_total": 200000,
-  "atualizado_em": "2026-12-11T16:09:43.141Z",
+  "atualizado_em": "2026-12-11T16:19:18.644Z",
   "lancamentos": [
     {
       "id": "entrada-luciana",
@@ -482,6 +482,16 @@
       "tipo": "abatimento",
       "autor": "Rogger",
       "registrado_em": "2026-12-11T16:09:43.141Z"
+    },
+    {
+      "id": "local-edb6e096-cc25-43d5-b653-03c5093db271",
+      "data": "2026-12-11",
+      "valor": 8410,
+      "descricao": "Aluguel e luz",
+      "natureza": "abatimento",
+      "tipo": "abatimento",
+      "autor": "Rogger",
+      "registrado_em": "2026-12-11T16:19:18.644Z"
     }
   ]
 }
