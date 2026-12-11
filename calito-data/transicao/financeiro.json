@@ -1,7 +1,7 @@
 {
   "versao": 1,
   "valor_total": 200000,
-  "atualizado_em": "2026-12-11T15:04:29.891Z",
+  "atualizado_em": "2026-12-11T16:09:43.141Z",
   "lancamentos": [
     {
       "id": "entrada-luciana",
@@ -472,6 +472,16 @@
       "tipo": "abatimento",
       "autor": "Rogger",
       "registrado_em": "2026-12-11T15:04:29.891Z"
+    },
+    {
+      "id": "local-058ab3b9-6768-4093-8257-a6f10c0b4cc2",
+      "data": "2026-12-11",
+      "valor": 2198,
+      "descricao": "Telhas",
+      "natureza": "abatimento",
+      "tipo": "abatimento",
+      "autor": "Rogger",
+      "registrado_em": "2026-12-11T16:09:43.141Z"
     }
   ]
 }
