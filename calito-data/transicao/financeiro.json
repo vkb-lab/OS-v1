@@ -1,7 +1,7 @@
 {
   "versao": 1,
   "valor_total": 200000,
-  "atualizado_em": "2026-12-17T15:17:30.130Z",
+  "atualizado_em": "2026-12-17T15:18:17.006Z",
   "lancamentos": [
     {
       "id": "entrada-luciana",
@@ -522,6 +522,16 @@
       "tipo": "abatimento",
       "autor": "Rogger",
       "registrado_em": "2026-12-17T15:17:30.130Z"
+    },
+    {
+      "id": "local-dad7bd5e-0508-4c88-869e-896514c1561a",
+      "data": "2026-12-17",
+      "valor": 2295,
+      "descricao": "Documentos frontier",
+      "natureza": "abatimento",
+      "tipo": "abatimento",
+      "autor": "Rogger",
+      "registrado_em": "2026-12-17T15:18:17.006Z"
     }
   ]
 }
