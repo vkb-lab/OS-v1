@@ -1,7 +1,7 @@
 {
   "versao": 1,
   "valor_total": 200000,
-  "atualizado_em": "2026-12-21T12:38:42.127Z",
+  "atualizado_em": "2026-12-21T13:49:39.440Z",
   "lancamentos": [
     {
       "id": "entrada-luciana",
@@ -572,6 +572,16 @@
       "tipo": "abatimento",
       "autor": "Rogger",
       "registrado_em": "2026-12-21T12:38:42.127Z"
+    },
+    {
+      "id": "local-f35e8c66-b460-4e78-b8d8-927862457b95",
+      "data": "2026-12-21",
+      "valor": 250,
+      "descricao": "Celular",
+      "natureza": "abatimento",
+      "tipo": "abatimento",
+      "autor": "Rogger",
+      "registrado_em": "2026-12-21T13:49:39.439Z"
     }
   ]
 }
